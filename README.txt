@@ -1,0 +1,1 @@
+DAREVOK V0.7: upload entire ZIP to Cloudflare. Creator Studio: select athletes, upload WAV or MP3, Start Recording, Stop & Save, then Save / share to phone. Manual recordings capped at 120 seconds. Keep tab visible. Browser codec support varies. Advanced settings remain available. Syntax checked; iPhone export not verified.
